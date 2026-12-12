@@ -1,6 +1,6 @@
 import { useLocation, useNavigate } from "react-router-dom";
 import { useEffect } from "react";
-import Sidebar from "./Sidebar";
+import Sidebar from "./sidebar";
 
 function Result() {
   const navigate = useNavigate();
